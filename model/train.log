@@ -1,0 +1,18 @@
+28830 train names, 3203 validation names
+14528 parameters
+step     1  train batch loss 3.3066  val loss 3.3070  (1s)
+step   500  train batch loss 2.1082  val loss 2.1701  (10s)
+step  1000  train batch loss 2.0931  val loss 2.1258  (19s)
+step  1500  train batch loss 2.0749  val loss 2.1110  (28s)
+step  2000  train batch loss 2.0465  val loss 2.0902  (36s)
+step  2500  train batch loss 2.0730  val loss 2.0800  (46s)
+step  3000  train batch loss 1.9956  val loss 2.0705  (56s)
+step  3500  train batch loss 2.0144  val loss 2.0631  (66s)
+step  4000  train batch loss 2.0193  val loss 2.0590  (76s)
+step  4500  train batch loss 2.0240  val loss 2.0536  (85s)
+step  5000  train batch loss 1.9721  val loss 2.0495  (95s)
+step  5500  train batch loss 2.0364  val loss 2.0472  (105s)
+step  6000  train batch loss 2.0545  val loss 2.0470  (114s)
+final validation loss 2.0470 nats/char
+saved weights_float.npz
+samples: luncey rondah kezliya lacier kei cian saivion aniyah hafriyah malan yaretn sussa
